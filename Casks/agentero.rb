@@ -1,21 +1,21 @@
 cask "agentero" do
-  version "0.19.1"
+  version "0.19.2"
 
   on_macos do
     on_arm do
-      sha256 "5d1de4c165013c5196a95c2d8e14ce0fb8d91bc8143a5b09b4b2d881abf1c865"
+      sha256 "5c82cfadad601edfeedd354d61f819bdef8b6094b4806e5f9ebe748ca2ef7893"
       url "https://github.com/poco-ai/Agentero/releases/download/v#{version}/Agentero_#{version}_aarch64.dmg"
     end
   end
 
   on_linux do
     on_arm do
-      sha256 "dc14060b8611302be28442b97b8ba1c4cdf81faeeb24cb0ae9a01ab6db92e3ef"
+      sha256 "22dd802f60196d0d470658fe7168f11663d26e6897f10220317ae4ba9da483d5"
       url "https://github.com/poco-ai/Agentero/releases/download/v#{version}/Agentero_#{version}_aarch64.AppImage"
       binary "Agentero_#{version}_aarch64.AppImage", target: "agentero"
     end
     on_intel do
-      sha256 "cdba4ff2fb2da899d7ece5a8d073492817cbaeb853e370d0d716f42beee85a8f"
+      sha256 "8abd32989b1b7a50e30f7b879b8ba6cbcbaf180ebffec943bd87cfdf55d5b215"
       url "https://github.com/poco-ai/Agentero/releases/download/v#{version}/Agentero_#{version}_amd64.AppImage"
       binary "Agentero_#{version}_amd64.AppImage", target: "agentero"
     end
