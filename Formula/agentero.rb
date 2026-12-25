@@ -1,18 +1,18 @@
 class Agentero < Formula
   desc "Headless Agentero CLI for Vault / Catalog"
   homepage "https://github.com/poco-ai/Agentero"
-  version "0.20.5"
+  version "0.21.0"
   license "MIT"
 
   if OS.mac? && Hardware::CPU.arm?
     url "https://github.com/poco-ai/Agentero/releases/download/v#{version}/agentero-cli-#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "afb92fc2523e843323456c8cf98ad69ecd7f514b7c00af16d315509695c6d1a1"
+    sha256 "280b79f6add3922cfb27080082c87bdbef6e8f64484565826071b09f9cfdd30d"
   elsif OS.linux? && Hardware::CPU.intel?
     url "https://github.com/poco-ai/Agentero/releases/download/v#{version}/agentero-cli-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-    sha256 "2b7387d51bb392f5f7ed97777fdca1d3bc17ccae6ce42ec29fccd24e3d11cf9a"
+    sha256 "4771eac11efc74763b68453a3fd83edf8e28ff859cdd3cc2e4ca0934a12b37b2"
   elsif OS.linux? && Hardware::CPU.arm?
     url "https://github.com/poco-ai/Agentero/releases/download/v#{version}/agentero-cli-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-    sha256 "bb49933797d2ba352c9f400b04af7c2ff21c30e6ac912134b20548bb589f7415"
+    sha256 "6d7a57b10ebb4c45b043be9e7544b89dd97463581a5dcd40fa389d5ebc839e78"
   else
     odie "Agentero CLI is not supported on this platform via Homebrew."
   end
